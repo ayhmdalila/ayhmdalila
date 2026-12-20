@@ -2,6 +2,9 @@
 </div>
 <img width="1983" height="793" alt="ChatGPT Image Jun 24, 2026, 01_45_52 PM" src="https://github.com/user-attachments/assets/89d4a502-3ee6-4081-bf69-82dc4e7dbdae" />
 
+<p align="center">
+  <a href="https://ayhm.is-a.dev/"><img src="https://img.shields.io/badge/%E2%9C%B3%20Portfolio-ayhm.is--a.dev%20%E2%86%97-ADCaff?style=for-the-badge&amp;labelColor=10182F" height="36" alt="Explore my portfolio at ayhm.is-a.dev" /></a>
+</p>
 
 ###
 
